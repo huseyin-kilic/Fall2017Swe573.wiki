@@ -1,1 +1,1 @@
-TTEvent Application Home
+TTEvent Application

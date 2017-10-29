@@ -119,19 +119,19 @@
 <tr>
   <td>Registration Page UI Development</td>
   <td>16 hours</td>
-  <td>03.12.2017</td>
+  <td>02.12.2017</td>
   <td>Not Started</td>
 </tr>
 <tr>
   <td>Profile Management Page UI Development</td>
   <td>16 hours</td>
-  <td>06.12.2017</td>
+  <td>04.12.2017</td>
   <td>Not Started</td>
 </tr>
 <tr>
   <td>UI Unit Tests Development</td>
   <td>8hours</td>
-  <td>07.12.2017</td>
+  <td>04.12.2017</td>
   <td>Not Started</td>
 </tr>
 <tr>
@@ -148,6 +148,9 @@
   <td>8hours</td>
   <td>11.12.2017</td>
   <td>Not Started</td>
+</tr>
+<tr>
+  <td colspan=4 align="center"><b>Milestone - First Release - 11.12.2017</b></td>
 </tr>
 </tbody>
 </table>

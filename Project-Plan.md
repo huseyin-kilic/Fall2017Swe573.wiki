@@ -10,18 +10,18 @@
 </thead>
 <tbody>
 <tr>
-  <td>Requirements Elicitation & Validation</td>
+  <td>1.1) Requirements Elicitation & Validation</td>
   <td>16 hours</td>
   <td>20.10.2017</td>
   <td></td>
-  <td></td>
+  <td>Completed</td>
 </tr>
 <tr>
-  <td>Requirements Documentation</td>
+  <td>1.2) Requirements Documentation</td>
   <td>8 hours</td>
   <td>23.10.2017</td>
-  <td></td>
-  <td></td>
+  <td>1.1</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td style="background-color:red" colspan=5 align="center">Milestone</td>

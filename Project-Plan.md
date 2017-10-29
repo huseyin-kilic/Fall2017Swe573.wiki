@@ -27,7 +27,7 @@
   <td>Completed</td>
 </tr>
 <tr>
-  <td>Research Web Development FFrameworks</td>
+  <td>Research Web Development Frameworks</td>
   <td>4 hours</td>
   <td>26.10.2017</td>
   <td>Completed</td>

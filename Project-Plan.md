@@ -24,7 +24,7 @@
   <td>Completed</td>
 </tr>
 <tr>
-  <td style="background-color:red" colspan=5 align="center">Milestone</td>
+  <td colspan=5 align="center"><b>Milestone 29.10.2017</b></td>
 </tr>
 </tbody>
 </table>

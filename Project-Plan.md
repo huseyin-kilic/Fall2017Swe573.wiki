@@ -15,19 +15,43 @@
   <td>Completed</td>
 </tr>
 <tr>
-  <td>Requirements Documentation</td>
+  <td>Documentation of Requirements</td>
   <td>8 hours</td>
   <td>23.10.2017</td>
   <td>Completed</td>
 </tr>
 <tr>
-  <td>Requirements Documentation</td>
+  <td>Explore Public APIs to be Used</td>
   <td>8 hours</td>
-  <td>23.10.2017</td>
+  <td>25.10.2017</td>
   <td>Completed</td>
 </tr>
 <tr>
-  <td colspan=4 align="center"><b>Milestone - Requirement Specification and Design - 29.10.2017</b></td>
+  <td>Research Web Development FFrameworks</td>
+  <td>4 hours</td>
+  <td>26.10.2017</td>
+  <td>Completed</td>
+</tr>
+<tr>
+  <td>Research Continuous Integration & Deployment</td>
+  <td>4 hours</td>
+  <td>27.10.2017</td>
+  <td>Completed</td>
+</tr>
+<tr>
+  <td>Create UML Use Case Diagrams</td>
+  <td>8 hours</td>
+  <td>25.10.2017</td>
+  <td>Ongoing</td>
+</tr>
+<tr>
+  <td>Create UML Sequence Diagrams</td>
+  <td>8 hours</td>
+  <td>25.10.2017</td>
+  <td>Ongoing</td>
+</tr>
+<tr>
+  <td colspan=4 align="center"><b>Milestone - Requirement Specification and Design - 30.10.2017</b></td>
 </tr>
 </tbody>
 </table>

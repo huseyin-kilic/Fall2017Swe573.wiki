@@ -41,17 +41,53 @@
 <tr>
   <td>Create UML Use Case Diagrams</td>
   <td>8 hours</td>
-  <td>25.10.2017</td>
+  <td>29.10.2017</td>
   <td>Ongoing</td>
 </tr>
 <tr>
   <td>Create UML Sequence Diagrams</td>
   <td>8 hours</td>
-  <td>25.10.2017</td>
+  <td>29.10.2017</td>
   <td>Ongoing</td>
 </tr>
 <tr>
   <td colspan=4 align="center"><b>Milestone - Requirement Specification and Design - 30.10.2017</b></td>
+</tr>
+<tr>
+  <td>Environment Setup</td>
+  <td>8 hours</td>
+  <td>01.11.2017</td>
+  <td>Completed</td>
+</tr>
+<tr>
+  <td>POC Study With APIs</td>
+  <td>8 hours</td>
+  <td>02.11.2017</td>
+  <td>Completed</td>
+</tr>
+<tr>
+  <td>Database Objects Creation</td>
+  <td>8 hours</td>
+  <td>04.11.2017</td>
+  <td>Completed</td>
+</tr>
+<tr>
+  <td>Profile Management Web Service Development</td>
+  <td>8 hours</td>
+  <td>04.11.2017</td>
+  <td>Completed</td>
+</tr>
+<tr>
+  <td>Registration Web Service Development</td>
+  <td>8 hours</td>
+  <td>08.11.2017</td>
+  <td>Completed</td>
+</tr>
+<tr>
+  <td>Notification Web Service Development</td>
+  <td>8 hours</td>
+  <td>12.11.2017</td>
+  <td>Completed</td>
 </tr>
 </tbody>
 </table>

@@ -57,37 +57,97 @@
   <td>Environment Setup</td>
   <td>8 hours</td>
   <td>01.11.2017</td>
-  <td>Completed</td>
+  <td>Ongoing</td>
 </tr>
 <tr>
   <td>POC Study With APIs</td>
   <td>8 hours</td>
   <td>02.11.2017</td>
-  <td>Completed</td>
+  <td>Not Started</td>
 </tr>
 <tr>
   <td>Database Objects Creation</td>
   <td>8 hours</td>
-  <td>04.11.2017</td>
-  <td>Completed</td>
-</tr>
-<tr>
-  <td>Profile Management Web Service Development</td>
-  <td>8 hours</td>
-  <td>04.11.2017</td>
-  <td>Completed</td>
+  <td>05.11.2017</td>
+  <td>Not Started</td>
 </tr>
 <tr>
   <td>Registration Web Service Development</td>
   <td>8 hours</td>
-  <td>08.11.2017</td>
-  <td>Completed</td>
+  <td>09.11.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>Profile Management Web Service Development</td>
+  <td>8 hours</td>
+  <td>11.11.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>Preference Management Web Service Development</td>
+  <td>8 hours</td>
+  <td>14.11.2017</td>
+  <td>Not Started</td>
 </tr>
 <tr>
   <td>Notification Web Service Development</td>
+  <td>16 hours</td>
+  <td>18.11.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>Backend Unit Tests Development</td>
+  <td>8hours</td>
+  <td>22.11.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td colspan=4 align="center"><b>Milestone - Backend Application Development - 13.11.2017</b></td>
+</tr>
+<tr>
+  <td>Research on UI Frameworks</td>
   <td>8 hours</td>
-  <td>12.11.2017</td>
-  <td>Completed</td>
+  <td>24.11.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>UI Application Setup</td>
+  <td>8 hours</td>
+  <td>28.11.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>Registration Page UI Development</td>
+  <td>16 hours</td>
+  <td>03.12.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>Profile Management Page UI Development</td>
+  <td>16 hours</td>
+  <td>06.12.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>UI Unit Tests Development</td>
+  <td>8hours</td>
+  <td>07.12.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td colspan=4 align="center"><b>Milestone - User Interface Development - 27.11.2017</b></td>
+</tr>
+<tr>
+  <td>E2E Tests & Bug Fix</td>
+  <td>8hours</td>
+  <td>09.12.2017</td>
+  <td>Not Started</td>
+</tr>
+<tr>
+  <td>Release & Deployment</td>
+  <td>8hours</td>
+  <td>11.12.2017</td>
+  <td>Not Started</td>
 </tr>
 </tbody>
 </table>

@@ -5,3 +5,4 @@
 | Research on Spring Social Project & Twitter API Integration | 2 hours | 2 hours |
 | Requirements Elicitation & Validation | 16 hours | 16 hours |
 | Requirements Documentation  | 8 hours | 8 hours |
+| Project Planning  | 8 hours | 8 hours |

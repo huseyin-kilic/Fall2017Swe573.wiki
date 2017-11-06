@@ -6,3 +6,5 @@
 | Requirements Elicitation & Validation | 16 hours | 16 hours |
 | Requirements Documentation  | 8 hours | 8 hours |
 | Project Planning  | 8 hours | 8 hours |
+| Use Case Diagrams  | 8 hours | 8 hours |
+| Sequence Diagrams  | 8 hours | 8 hours |

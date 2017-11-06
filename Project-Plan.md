@@ -102,7 +102,7 @@
   <td>Outstanding</td>
 </tr>
 <tr>
-  <td colspan=4 align="center"><b>Milestone - Backend Application Development - 13.11.2017</b></td>
+  <td colspan=4 align="center"><b>Milestone - Backend Application Development - 20.11.2017</b></td>
 </tr>
 <tr>
   <td>Research on UI Frameworks</td>
@@ -135,7 +135,7 @@
   <td>Outstanding</td>
 </tr>
 <tr>
-  <td colspan=4 align="center"><b>Milestone - User Interface Development - 27.11.2017</b></td>
+  <td colspan=4 align="center"><b>Milestone - User Interface Development - 04.12.2017</b></td>
 </tr>
 <tr>
   <td>E2E Tests & Bug Fix</td>

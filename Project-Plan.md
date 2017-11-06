@@ -98,7 +98,7 @@
 <tr>
   <td>Backend Unit Tests Development</td>
   <td>8hours</td>
-  <td>22.11.2017</td>
+  <td>20.11.2017</td>
   <td>Outstanding</td>
 </tr>
 <tr>

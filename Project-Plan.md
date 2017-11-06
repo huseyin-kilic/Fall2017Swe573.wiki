@@ -42,13 +42,13 @@
   <td>Create UML Use Case Diagrams</td>
   <td>8 hours</td>
   <td>29.10.2017</td>
-  <td>Ongoing</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>Create UML Sequence Diagrams</td>
   <td>8 hours</td>
   <td>29.10.2017</td>
-  <td>Ongoing</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td colspan=4 align="center"><b>Milestone - Requirement Specification and Design - 30.10.2017</b></td>

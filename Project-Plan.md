@@ -4,7 +4,8 @@
   <th>Task</th>
   <th>Estimated Time</th>
   <th>Due Date</th>
-  <th>Status</th>
+  <th>Predecessor</th>
+  <th>Status</th> 
 </tr>
 </thead>
 <tbody>

@@ -75,7 +75,7 @@
   <td>8 hours</td>
   <td>01.11.2017</td>
   <td>4, 5</td>
-  <td>Ongoing</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>9</td>
@@ -83,7 +83,7 @@
   <td>8 hours</td>
   <td>02.11.2017</td>
   <td>8</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>10</td>
@@ -91,7 +91,7 @@
   <td>8 hours</td>
   <td>05.11.2017</td>
   <td>8</td>
-  <td>Outstanding</td>
+  <td>Ongoing</td>
 </tr>
 <tr>
   <td>11</td>

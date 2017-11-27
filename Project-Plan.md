@@ -31,6 +31,7 @@
   <td>Explore Public APIs to be Used</td>
   <td>8 hours</td>
   <td>25.10.2017</td>
+  <td></td>
   <td>Completed</td>
 </tr>
 <tr>
@@ -38,6 +39,7 @@
   <td>Research Web Development Frameworks</td>
   <td>4 hours</td>
   <td>26.10.2017</td>
+  <td></td>
   <td>Completed</td>
 </tr>
 <tr>
@@ -45,6 +47,7 @@
   <td>Research Continuous Integration & Deployment</td>
   <td>4 hours</td>
   <td>27.10.2017</td>
+  <td></td>
   <td>Completed</td>
 </tr>
 <tr>
@@ -138,6 +141,7 @@
   <td>Research on UI Frameworks</td>
   <td>8 hours</td>
   <td>24.11.2017</td>
+  <td></td>
   <td>Outstanding</td>
 </tr>
 <tr>

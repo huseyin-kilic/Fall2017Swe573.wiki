@@ -60,7 +60,7 @@
   <td>Completed</td>
 </tr>
 <tr>
-  <td colspan=4 align="center"><b>Milestone - Requirement Specification and Design - 30.10.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - Requirement Specification and Design - 30.10.2017</b></td>
 </tr>
 <tr>
   <td>8</td>
@@ -119,7 +119,7 @@
   <td>Outstanding</td>
 </tr>
 <tr>
-  <td colspan=4 align="center"><b>Milestone - Backend Application Development - 20.11.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - Backend Application Development - 20.11.2017</b></td>
 </tr>
 <tr>
   <td>16</td>
@@ -157,7 +157,7 @@
   <td>Outstanding</td>
 </tr>
 <tr>
-  <td colspan=4 align="center"><b>Milestone - User Interface Development - 04.12.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - User Interface Development - 04.12.2017</b></td>
 </tr>
 <tr>
   <td>21</td>
@@ -174,7 +174,7 @@
   <td>Outstanding</td>
 </tr>
 <tr>
-  <td colspan=4 align="center"><b>Milestone - First Release - 11.12.2017</b></td>
+  <td colspan=6 align="center"><b>Milestone - First Release - 11.12.2017</b></td>
 </tr>
 </tbody>
 </table>

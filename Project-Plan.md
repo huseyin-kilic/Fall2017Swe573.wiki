@@ -130,7 +130,7 @@
   <td>Backend Unit Tests Development</td>
   <td>8hours</td>
   <td>20.11.2017</td>
-  <td>11, 12, 13, 14</td>
+  <td>11, 13, 14</td>
   <td>Outstanding</td>
 </tr>
 <tr>
@@ -157,7 +157,7 @@
   <td>Registration Page UI Development</td>
   <td>16 hours</td>
   <td>02.12.2017</td>
-  <td>11, 16</td>
+  <td>11, 17</td>
   <td>Outstanding</td>
 </tr>
 <tr>
@@ -165,7 +165,7 @@
   <td>Profile Management Page UI Development</td>
   <td>16 hours</td>
   <td>04.12.2017</td>
-  <td>12, 16</td>
+  <td>12, 17</td>
   <td>Outstanding</td>
 </tr>
 <tr>

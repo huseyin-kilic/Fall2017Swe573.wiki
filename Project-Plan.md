@@ -91,7 +91,7 @@
   <td>8 hours</td>
   <td>05.11.2017</td>
   <td>8</td>
-  <td>Ongoing</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>11</td>
@@ -99,7 +99,7 @@
   <td>8 hours</td>
   <td>09.11.2017</td>
   <td>10</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>12</td>
@@ -107,7 +107,7 @@
   <td>8 hours</td>
   <td>11.11.2017</td>
   <td>10</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>13</td>
@@ -115,7 +115,7 @@
   <td>8 hours</td>
   <td>14.11.2017</td>
   <td>12</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>14</td>
@@ -123,7 +123,7 @@
   <td>16 hours</td>
   <td>18.11.2017</td>
   <td>13</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>15</td>
@@ -131,7 +131,7 @@
   <td>8hours</td>
   <td>20.11.2017</td>
   <td>11, 13, 14</td>
-  <td>Outstanding</td>
+  <td>Ongoing</td>
 </tr>
 <tr>
   <td colspan=6 align="center"><b>Milestone - Backend Application Development - 20.11.2017</b></td>
@@ -142,7 +142,7 @@
   <td>8 hours</td>
   <td>24.11.2017</td>
   <td></td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>17</td>
@@ -150,7 +150,7 @@
   <td>8 hours</td>
   <td>28.11.2017</td>
   <td>16</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>18</td>
@@ -158,7 +158,7 @@
   <td>16 hours</td>
   <td>02.12.2017</td>
   <td>11, 17</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>19</td>
@@ -166,7 +166,7 @@
   <td>16 hours</td>
   <td>04.12.2017</td>
   <td>12, 17</td>
-  <td>Outstanding</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>20</td>
@@ -174,7 +174,7 @@
   <td>8hours</td>
   <td>04.12.2017</td>
   <td>18, 19</td>
-  <td>Outstanding</td>
+  <td>Ongoing</td>
 </tr>
 <tr>
   <td colspan=6 align="center"><b>Milestone - User Interface Development - 04.12.2017</b></td>
@@ -185,7 +185,7 @@
   <td>8hours</td>
   <td>09.12.2017</td>
   <td>15, 20</td>
-  <td>Outstanding</td>
+  <td>Ongoing</td>
 </tr>
 <tr>
   <td>22</td>

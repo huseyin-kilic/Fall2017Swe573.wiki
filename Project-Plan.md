@@ -131,7 +131,7 @@
   <td>8hours</td>
   <td>20.11.2017</td>
   <td>11, 13, 14</td>
-  <td>Ongoing</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td colspan=6 align="center"><b>Milestone - Backend Application Development - 20.11.2017</b></td>
@@ -174,7 +174,7 @@
   <td>8hours</td>
   <td>04.12.2017</td>
   <td>18, 19</td>
-  <td>Ongoing</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td colspan=6 align="center"><b>Milestone - User Interface Development - 04.12.2017</b></td>
@@ -185,7 +185,7 @@
   <td>8hours</td>
   <td>09.12.2017</td>
   <td>15, 20</td>
-  <td>Ongoing</td>
+  <td>Completed</td>
 </tr>
 <tr>
   <td>22</td>
